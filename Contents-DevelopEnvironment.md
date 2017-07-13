@@ -11,6 +11,8 @@ Windows, MacOS, Linuxで開発、動作可能です。
 
 ### Windows
 
+コンテンツを作るだけならば、ライブラリのインストールは不要です。
+
 ||OpenCV|Boost|
 |:----|:----:|:----:|
 |LedLib|○|○|
@@ -51,6 +53,8 @@ C++のみ
 ||Windows|MacOS|Linux|
 |:--|:--:|:--:|:--:|
 |C++|○|○|○|
-|Ruby|○|○|未対応|
-|Python2|○|○|未対応|
-|Python3|○|○|未対応|
+|Ruby|○|○|未対応※|
+|Python2|○|○|未対応※|
+|Python3|○|○|未対応※|
+
+※LedLibを.soにビルドするmakefileを作れば対応可能と考えています。
