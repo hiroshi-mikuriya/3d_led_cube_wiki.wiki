@@ -5,14 +5,18 @@
 #### [[1. githubアカウントの作成|sign_up_to_github]]
 #### [[2. gitのインストール|install_git]]
 
+## GitHubからのソースコードの取得
+#### [[3. 3d_led_cube のフォーク|fork_3d_led_cube]]
+#### [[4. フォークしたリポジトリのクローン|clone_forked_repository]]
+#### [[5. コンテンツのファイル名の決定|determine_contents_file_name]]
+
 ## コンテンツの作成作業
-#### [[2. 3d_led_cube のフォーク|fork_3d_led_cube]]
-#### [[3. フォークしたリポジトリのクローン|clone_forked_repository]]
-#### [[4. コンテンツのファイル名の決定|determine_contents_file_name]]
-#### [[5. コンテンツの実装|implement_contents]]
-#### [[6. コンテンツのテスト|test_contents]]
-#### [[7. コンテンツのコミットとプッシュ|commit_and_push_contents]]
-#### [[8. プルリクエストの発行|issue_pull_request]]
+#### [[6. コンテンツの実装|implement_contents]]
+#### [[7. コンテンツのテスト|test_contents]]
+
+## GitHubへのコンテンツのアップロードと本家リポジトリへの統合
+#### [[8. コンテンツのコミットとプッシュ|commit_and_push_contents]]
+#### [[9. プルリクエストの発行|issue_pull_request]]
 
 # 手順の詳細
 
