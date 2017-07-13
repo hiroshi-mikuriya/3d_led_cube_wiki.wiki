@@ -18,12 +18,16 @@ Windows, MacOS, Linuxで開発、動作可能です。
 |LedLib|○|○|
 |Content|-|-|
 
+OpenCVはビルドイメージが付属されていますが、Boostは自力でビルドする必要があります。
+
 ### MacOS
 
 ||OpenCV|Boost|
 |:----|:----:|:----:|
 |LedLib|○|○|
 |Content|○|-|
+
+$ brew install opencv boost
 
 ### Linux
 
