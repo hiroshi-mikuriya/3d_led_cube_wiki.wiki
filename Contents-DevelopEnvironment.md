@@ -1,0 +1,56 @@
+# 開発環境構築
+
+## OS
+Windows, MacOS, Linuxで開発、動作可能です。
+3D LED実機との通信、3D LEDのシミュレータはLedLibに含まれており、コンテンツ開発はLedLibの機能を使いながら行います。
+
+## ライブラリ
+
+開発OS、LedLib、コンテンツによって必要なライブラリは異なります。
+最初はLedLibには手を入れず、コンテンツのみを開発することを推奨します。
+
+### Windows
+
+||OpenCV|Boost|
+|:----|:----:|:----:|
+|LedLib|○|○|
+|Content|-|-|
+
+### MacOS
+
+||OpenCV|Boost|
+|:----|:----:|:----:|
+|LedLib|○|○|
+|Content|○|-|
+
+### Linux
+
+||OpenCV|Boost|
+|:----|:----:|:----:|
+|LedLib|○|○|
+|Content|?|?|
+
+## プログラミング言語
+
+### LebLib
+
+C++のみ
+
+開発IDE
+
+|OS|IDE|
+|:--|:--|
+|Windows|Visual Studio※|
+|MacOS|XCode|
+|Linux|?|
+
+※フリー版（Visual Studio Communityなど）で開発可能と思うが未検証
+
+### コンテンツ
+
+||Windows|MacOS|Linux|
+|:--|:--:|:--:|:--:|
+|C++|○|○|○|
+|Ruby|○|○|未対応|
+|Python2|○|○|未対応|
+|Python3|○|○|未対応|
