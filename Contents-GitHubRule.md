@@ -80,35 +80,46 @@ GitHubリポジトリ上のソースコードをローカルの開発環境に�
 | python2 | 3d_led_cube/content/python2/ | 3d_led_cube/content/python2/contents |
 | python3 | 3d_led_cube/content/python3/ | 3d_led_cube/content/python3/contents |
 | ruby | 3d_led_cube/content/ruby/ | 3d_led_cube/content/ruby/contents | 
-| c++(windows) | TBD | TBD | 
-| c++(macOS)   | TBD | TBD | 
+| c++(windows) | 3d_led_cube/content/ruby/c++/(github id)_win-(コンテンツのタイトル) | ←同じ | 
+| c++(macOS)   | 3d_led_cube/content/ruby/c++/(github id)_mac-(コンテンツのタイトル) | ←同じ | 
 
 - python / rubyの場合
 
 1. 上記表「コンテンツの格納場所」に置いてある"your-github-id_content_name"ディレクトリコピーして、自分のコンテンツを格納するフォルダを作成します。
 
 2. フォルダ名を以下の命名規則に従い変更します。
-[your github id] + [コンテンツのタイトル]
+[your github id] + "_" + [コンテンツのタイトル]
 
 > 例) hiroshi-mikuriya_twinklestar
 
 - C++の場合
 
-ルール策定完了次第展開いたします。
+1. 上記表「コンテンツの格納場所」に置いてある"hiroshi-mikuriya_win-sample"ディレクトリコピーして、自分のコンテンツを格納するフォルダを作成します。
+
+2. フォルダ名を以下の命名規則に従い変更します。
+
+| OS | 命名規則 |
+| -- | ------ |
+| windows  | [your github id] + "_win-" + [コンテンツのタイトル] |
+| mac  | [your github id] + "_mac-" + [コンテンツのタイトル] |
+
+> 例) hiroshi-mikuriya_mac-twinklestar
+
 
 ### 6. コンテンツの実装
 
 コンテンツを実装します。
-
+  
+  
 - python / rubyの場合
 
 execute(led)メソッド内に記述します。
 5.で作ったフォルダ内ならば、どのようなファイル構成にしてもOKです。
-
+  
+  
 - C++の場合
 
-ルール策定完了次第展開いたします。
-今は、格納されているプロジェクトを書き換えて実装してください
+sampleを参考に実装をします。
 
 ### 7. コンテンツのテスト
 
