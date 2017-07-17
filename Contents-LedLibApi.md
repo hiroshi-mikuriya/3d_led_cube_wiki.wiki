@@ -6,6 +6,15 @@ LedLib controls lighting of 3D LED CUBE and show GUI simulator.
 
 ## Environment
 
+1. File Name
+
+|OS|File|
+|:--|:--|
+|Windows 32bit|ledLib32.dll|
+|Windows 64bit|ledLib64.dll|
+|MacOS|libledLib.dylib|
+|Linux|-|
+
 1. Build
 
 |OS|OpenCV2|Boost|
