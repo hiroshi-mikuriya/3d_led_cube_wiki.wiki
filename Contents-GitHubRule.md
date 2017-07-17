@@ -43,7 +43,7 @@ Windowsの場合は、https://git-scm.com/からWindows版をダウンロード�
 
 ## コンテンツの作成作業
 
-![Gitフロー](wiki/images/gitflow.png)
+![Gitフロー](/images/gitflow.png)
 
 ### 3. 3d_led_cubeのフォーク
 
