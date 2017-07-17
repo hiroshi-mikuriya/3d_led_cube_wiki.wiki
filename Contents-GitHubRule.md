@@ -43,7 +43,7 @@ Windowsの場合は、https://git-scm.com/からWindows版をダウンロード�
 
 ## コンテンツの作成作業
 
-![Gitフロー](/images/gitflow.png)
+![Gitフロー](https://github.com/hiroshi-mikuriya/3d_led_cube_wiki/blob/master/images/gitflow.png)
 
 ### 3. 3d_led_cubeのフォーク
 
@@ -173,5 +173,4 @@ IDEから実行をおこなってください。
 
 1. GitHubのプルリクエストという機能を使って、3d_led_cubeの本家のコードに反映(マージ)の依頼をします。
 2. 本家リポジトリのオーナーがマージの許可をすれば、コンテンツの提出が完了です。
-
 
