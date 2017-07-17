@@ -2,6 +2,7 @@
 
 ## Introduction
 
+LedLib controls lighting of 3D LED CUBE and show GUI simulator.
 
 ## Environment
 
