@@ -36,5 +36,5 @@ LedLib has following APIs.
     - ShowMotioningText1
     - ShowFirework
 
-Descriptions of the API are described in this URL.(doxygen format)  
+Descriptions of the APIs(doxygen format)  
 https://github.com/hiroshi-mikuriya/3d_led_cube/blob/master/lib/src/led.h
