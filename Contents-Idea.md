@@ -26,5 +26,5 @@
 |カメラで認識した顔のイラストを表示する<br>（実機は意外と色再現が悪いのでチューニング必要。）||
 |タイピングゲーム・間違えたら大爆発||
 |ノートPCには加速度センサーがついていることがあるので、それを生かして水タポタポする||
-|(HW)元気玉・波動拳<br>こんなの( 
+|(HW)元気玉・波動拳<br>こんなイメージ⇒
 https://www.google.co.jp/url?sa=t&rct=j&q=&esrc=s&source=video&cd=4&cad=rja&uact=8&ved=0ahUKEwiBs42815HVAhUJj5QKHVVbDU0QtwIIMDAD&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDpxSK6TetzA&usg=AFQjCNHN813OEoJDqf17eeriEVomvl65NQ)|新井|
