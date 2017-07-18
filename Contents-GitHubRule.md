@@ -39,7 +39,8 @@ https://github.com/join
 ### 2. gitのインストール
 
 おそらくMac、Linuxの方は既にインストールされていると思います。
-Windowsの場合は、https://git-scm.com/からWindows版をダウンロードしてインストールします
+Windowsの場合は、https://git-scm.com/からWindows版をダウンロードしてインストールします。  
+開発環境のネットワークがプロキシを使用している場合は、環境変数「https_proxy」を作成する必要があります。
 
 ## コンテンツの作成作業
 
