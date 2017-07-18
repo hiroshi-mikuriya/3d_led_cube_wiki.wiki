@@ -6,7 +6,7 @@ LedLib controls lighting of 3D LED CUBE and show GUI simulator.
 
 ## Environment
 
-1. File Name
+### File Name
 
 |OS|File|
 |:--|:--|
@@ -15,7 +15,7 @@ LedLib controls lighting of 3D LED CUBE and show GUI simulator.
 |MacOS|libledLib.dylib|
 |Linux|-|
 
-1. Build
+### Build
 
 |OS|OpenCV2|Boost|
 |:--|:--|:--|
@@ -23,7 +23,7 @@ LedLib controls lighting of 3D LED CUBE and show GUI simulator.
 |MacOS|○|○|
 |Linux|○|○|
 
-1. Link
+### Link
 
 |OS|OpenCV2|Boost|
 |:--|:--|:--|
